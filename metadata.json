@@ -1,0 +1,7 @@
+{
+  "name": "Houzeo Real Estate Search",
+  "description": "A high-performance, responsive real estate search page featuring an interactive map, dynamic property listings, and advanced filtering options.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
